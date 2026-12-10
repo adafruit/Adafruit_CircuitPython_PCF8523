@@ -32,7 +32,7 @@ intpin.direction = Direction.INPUT
 intpin.pull = Pull.UP
 
 # Main loop:
-timer.pulsed = False
+timer.timer_pulsed = False
 timer.timer_interrupt = True
 while True:
     print("low-frequency timer: checking interrupt")
